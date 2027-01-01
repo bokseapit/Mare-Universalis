@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "archipelago:item/steel_halberd"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 52],
+      "translation": [0, 8.4, 0.55],
+      "scale": [1.86, 1.92, 1.78]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 32],
+      "translation": [0.8, 5.3, 1.1],
+      "scale": [1.45, 1.52, 1.40]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -52],
+      "translation": [0, 8.4, 0.55],
+      "scale": [1.86, 1.92, 1.78]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 90, -32],
+      "translation": [0.8, 5.3, 1.1],
+      "scale": [1.45, 1.52, 1.40]
+    }
+  }
+}

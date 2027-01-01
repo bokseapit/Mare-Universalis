@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "archipelago:item/steel_battleaxe"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 50],
+      "translation": [0, 7.3, 0.55],
+      "scale": [1.74, 1.80, 1.66]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 30],
+      "translation": [0.9, 4.8, 1.15],
+      "scale": [1.36, 1.42, 1.32]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -50],
+      "translation": [0, 7.3, 0.55],
+      "scale": [1.74, 1.80, 1.66]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 90, -30],
+      "translation": [0.9, 4.8, 1.15],
+      "scale": [1.36, 1.42, 1.32]
+    }
+  }
+}

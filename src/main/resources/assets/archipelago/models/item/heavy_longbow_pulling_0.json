@@ -1,0 +1,6 @@
+{
+  "parent": "archipelago:item/heavy_longbow",
+  "textures": {
+    "layer0": "archipelago:item/heavy_longbow_pulling_0"
+  }
+}

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:gold_ingot"}, {"item": "minecraft:stick"}, {"item": "minecraft:spruce_slab"}], "result": {"id": "archipelago:ship_bell", "count": 1}}

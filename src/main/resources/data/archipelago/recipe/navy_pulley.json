@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:string"}, {"item": "minecraft:oak_planks"}, {"item": "minecraft:iron_nugget"}], "result": {"id": "archipelago:pulley", "count": 4}}

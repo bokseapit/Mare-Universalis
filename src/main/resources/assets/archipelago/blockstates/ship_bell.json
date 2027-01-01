@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "archipelago:block/ship_bell", "y": 0}, "facing=east": {"model": "archipelago:block/ship_bell", "y": 90}, "facing=south": {"model": "archipelago:block/ship_bell", "y": 180}, "facing=west": {"model": "archipelago:block/ship_bell", "y": 270}}}

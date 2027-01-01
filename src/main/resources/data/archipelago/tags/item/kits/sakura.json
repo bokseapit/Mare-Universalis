@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:sakura_helmet",
+    "archipelago:sakura_chestplate",
+    "archipelago:sakura_leggings",
+    "archipelago:sakura_boots",
+    "archipelago:sakura_weapon"
+  ]
+}

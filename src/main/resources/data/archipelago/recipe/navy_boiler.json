@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:furnace"}, {"item": "minecraft:copper_ingot"}, {"item": "minecraft:torch"}], "result": {"id": "archipelago:boiler", "count": 1}}

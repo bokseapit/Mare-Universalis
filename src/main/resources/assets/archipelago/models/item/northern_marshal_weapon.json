@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "archipelago:item/northern_marshal_weapon"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 54],
+      "translation": [0, 7.9, 0.5],
+      "scale": [1.56, 1.88, 1.40]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -54],
+      "translation": [0, 7.9, 0.5],
+      "scale": [1.56, 1.88, 1.40]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 30],
+      "translation": [0.9, 5.0, 1.1],
+      "scale": [1.32, 1.54, 1.24]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 90, -30],
+      "translation": [0.9, 5.0, 1.1],
+      "scale": [1.32, 1.54, 1.24]
+    }
+  }
+}

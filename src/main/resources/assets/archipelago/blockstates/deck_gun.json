@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "archipelago:block/deck_gun",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "archipelago:block/deck_gun",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "archipelago:block/deck_gun",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "archipelago:block/deck_gun",
+      "y": 270
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:foundry_levy_helmet",
+    "archipelago:foundry_levy_chestplate",
+    "archipelago:foundry_levy_leggings",
+    "archipelago:foundry_levy_boots",
+    "archipelago:foundry_levy_weapon"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:windmill_helmet",
+    "archipelago:windmill_chestplate",
+    "archipelago:windmill_leggings",
+    "archipelago:windmill_boots",
+    "archipelago:windmill_weapon"
+  ]
+}

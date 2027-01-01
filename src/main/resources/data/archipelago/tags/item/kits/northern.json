@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:northern_helmet",
+    "archipelago:northern_chestplate",
+    "archipelago:northern_leggings",
+    "archipelago:northern_boots",
+    "archipelago:northern_weapon"
+  ]
+}

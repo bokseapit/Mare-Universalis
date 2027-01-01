@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "archipelago:item/steel_rapier"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        53
+      ],
+      "translation": [
+        0,
+        5.9,
+        0.55
+      ],
+      "scale": [
+        1.39,
+        1.39,
+        1.39
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        26.5
+      ],
+      "translation": [
+        1.13,
+        3.54,
+        1.42
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -53
+      ],
+      "translation": [
+        0,
+        5.9,
+        0.55
+      ],
+      "scale": [
+        1.39,
+        1.39,
+        1.39
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -26.5
+      ],
+      "translation": [
+        1.13,
+        3.54,
+        1.42
+      ],
+      "scale": [
+        1.08,
+        1.08,
+        1.08
+      ]
+    }
+  }
+}

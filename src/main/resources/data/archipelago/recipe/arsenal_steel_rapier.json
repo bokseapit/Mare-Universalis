@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "archipelago:iron_rapier"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "archipelago:ancient_iron_core"
+    },
+    {
+      "item": "minecraft:amethyst_shard"
+    }
+  ],
+  "result": {
+    "id": "archipelago:steel_rapier",
+    "count": 1
+  }
+}

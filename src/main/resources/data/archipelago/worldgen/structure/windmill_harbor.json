@@ -1,0 +1,8 @@
+{
+  "type": "archipelago:harbor",
+  "biomes": "#archipelago:seas",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "none",
+  "style": "windmill"
+}

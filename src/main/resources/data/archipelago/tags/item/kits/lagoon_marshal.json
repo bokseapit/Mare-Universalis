@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:lagoon_marshal_helmet",
+    "archipelago:lagoon_marshal_chestplate",
+    "archipelago:lagoon_marshal_leggings",
+    "archipelago:lagoon_marshal_boots",
+    "archipelago:lagoon_marshal_weapon"
+  ]
+}

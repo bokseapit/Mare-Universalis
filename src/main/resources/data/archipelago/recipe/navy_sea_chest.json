@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:chest"}, {"item": "minecraft:iron_nugget"}, {"item": "minecraft:gold_nugget"}], "result": {"id": "archipelago:sea_chest", "count": 2}}

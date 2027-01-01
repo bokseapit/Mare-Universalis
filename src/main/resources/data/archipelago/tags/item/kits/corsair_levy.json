@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:corsair_levy_helmet",
+    "archipelago:corsair_levy_chestplate",
+    "archipelago:corsair_levy_leggings",
+    "archipelago:corsair_levy_boots",
+    "archipelago:corsair_levy_weapon"
+  ]
+}

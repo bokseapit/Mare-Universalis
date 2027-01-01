@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "archipelago:iron_halberd"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "archipelago:ancient_iron_core"
+    },
+    {
+      "item": "minecraft:copper_ingot"
+    }
+  ],
+  "result": {
+    "id": "archipelago:steel_halberd",
+    "count": 1
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "archipelago:item/iron_warhammer"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        49
+      ],
+      "translation": [
+        0,
+        6.1,
+        0.55
+      ],
+      "scale": [
+        1.52,
+        1.52,
+        1.52
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        24.5
+      ],
+      "translation": [
+        1.13,
+        3.66,
+        1.42
+      ],
+      "scale": [
+        1.11,
+        1.11,
+        1.11
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -49
+      ],
+      "translation": [
+        0,
+        6.1,
+        0.55
+      ],
+      "scale": [
+        1.52,
+        1.52,
+        1.52
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -24.5
+      ],
+      "translation": [
+        1.13,
+        3.66,
+        1.42
+      ],
+      "scale": [
+        1.11,
+        1.11,
+        1.11
+      ]
+    }
+  }
+}

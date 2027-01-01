@@ -1,0 +1,138 @@
+{
+  "music.arena_tourney": {
+    "sounds": [
+      {
+        "name": "archipelago:music/arena_tourney",
+        "stream": true
+      }
+    ]
+  },
+  "music.battle_naval": {
+    "sounds": [
+      {
+        "name": "archipelago:music/battle_naval",
+        "stream": true
+      }
+    ]
+  },
+  "music.battle_skirmish": {
+    "sounds": [
+      {
+        "name": "archipelago:music/battle_skirmish",
+        "stream": true
+      }
+    ]
+  },
+  "music.boss_abyssal": {
+    "sounds": [
+      {
+        "name": "archipelago:music/boss_abyssal",
+        "stream": true
+      }
+    ]
+  },
+  "music.dungeon_ruins": {
+    "sounds": [
+      {
+        "name": "archipelago:music/dungeon_ruins",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_astral": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_astral",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_corsair": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_corsair",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_europe": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_europe",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_foundry": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_foundry",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_lagoon": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_lagoon",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_neutral": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_neutral",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_northern": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_northern",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_saffron": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_saffron",
+        "stream": true
+      }
+    ]
+  },
+  "music.port_sakura": {
+    "sounds": [
+      {
+        "name": "archipelago:music/port_sakura",
+        "stream": true
+      }
+    ]
+  },
+  "music.sea_calm": {
+    "sounds": [
+      {
+        "name": "archipelago:music/sea_calm",
+        "stream": true
+      }
+    ]
+  },
+  "music.sea_storm": {
+    "sounds": [
+      {
+        "name": "archipelago:music/sea_storm",
+        "stream": true
+      }
+    ]
+  },
+  "music.title_theme": {
+    "sounds": [
+      {
+        "name": "archipelago:music/title_theme",
+        "stream": true
+      }
+    ]
+  }
+}

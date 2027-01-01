@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "archipelago:iron_scimitar"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "archipelago:ancient_iron_core"
+    },
+    {
+      "item": "minecraft:blaze_powder"
+    }
+  ],
+  "result": {
+    "id": "archipelago:steel_scimitar",
+    "count": 1
+  }
+}

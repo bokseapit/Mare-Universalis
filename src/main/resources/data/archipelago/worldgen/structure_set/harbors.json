@@ -1,0 +1,59 @@
+{
+  "structures": [
+    {
+      "structure": "archipelago:southern_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:northern_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:neutral_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:sakura_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:saffron_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:lagoon_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:corsair_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:foundry_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:astral_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:windmill_harbor",
+      "weight": 1
+    },
+    {
+      "structure": "archipelago:outpost",
+      "weight": 3
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 8,
+    "separation": 7,
+    "salt": 71398751,
+    "locate_offset": [
+      8,
+      0,
+      8
+    ]
+  }
+}

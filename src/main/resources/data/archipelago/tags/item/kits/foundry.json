@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:foundry_helmet",
+    "archipelago:foundry_chestplate",
+    "archipelago:foundry_leggings",
+    "archipelago:foundry_boots",
+    "archipelago:foundry_weapon"
+  ]
+}

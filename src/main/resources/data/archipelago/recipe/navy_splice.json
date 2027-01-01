@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:string"}, {"item": "minecraft:string"}, {"item": "minecraft:oak_button"}], "result": {"id": "archipelago:splice", "count": 12}}

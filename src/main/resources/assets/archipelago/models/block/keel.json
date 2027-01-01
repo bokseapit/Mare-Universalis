@@ -1,0 +1,175 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "iron_block": "minecraft:block/iron_block",
+    "dark_oak_planks": "minecraft:block/dark_oak_planks",
+    "gold_block": "minecraft:block/gold_block",
+    "polished_blackstone": "minecraft:block/polished_blackstone",
+    "spruce_planks": "minecraft:block/spruce_planks",
+    "black_concrete": "minecraft:block/black_concrete",
+    "cut_copper": "minecraft:block/cut_copper",
+    "particle": "minecraft:block/spruce_planks"
+  },
+  "elements": [
+    {
+      "from": [
+        0.4,
+        0.0,
+        0.4
+      ],
+      "to": [
+        15.6,
+        15.6,
+        15.6
+      ],
+      "faces": {
+        "north": {
+          "texture": "#spruce_planks"
+        },
+        "south": {
+          "texture": "#spruce_planks"
+        },
+        "east": {
+          "texture": "#spruce_planks"
+        },
+        "west": {
+          "texture": "#spruce_planks"
+        },
+        "up": {
+          "texture": "#spruce_planks"
+        },
+        "down": {
+          "texture": "#spruce_planks"
+        }
+      }
+    },
+    {
+      "from": [
+        1.0,
+        0.1,
+        0.15
+      ],
+      "to": [
+        3.0,
+        15.9,
+        15.85
+      ],
+      "faces": {
+        "north": {
+          "texture": "#polished_blackstone"
+        },
+        "south": {
+          "texture": "#polished_blackstone"
+        },
+        "east": {
+          "texture": "#polished_blackstone"
+        },
+        "west": {
+          "texture": "#polished_blackstone"
+        },
+        "up": {
+          "texture": "#polished_blackstone"
+        },
+        "down": {
+          "texture": "#polished_blackstone"
+        }
+      }
+    },
+    {
+      "from": [
+        13.0,
+        0.1,
+        0.15
+      ],
+      "to": [
+        15.0,
+        15.9,
+        15.85
+      ],
+      "faces": {
+        "north": {
+          "texture": "#polished_blackstone"
+        },
+        "south": {
+          "texture": "#polished_blackstone"
+        },
+        "east": {
+          "texture": "#polished_blackstone"
+        },
+        "west": {
+          "texture": "#polished_blackstone"
+        },
+        "up": {
+          "texture": "#polished_blackstone"
+        },
+        "down": {
+          "texture": "#polished_blackstone"
+        }
+      }
+    },
+    {
+      "from": [
+        4.2,
+        4.2,
+        0.15
+      ],
+      "to": [
+        11.8,
+        11.8,
+        0.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cut_copper"
+        },
+        "south": {
+          "texture": "#cut_copper"
+        },
+        "east": {
+          "texture": "#cut_copper"
+        },
+        "west": {
+          "texture": "#cut_copper"
+        },
+        "up": {
+          "texture": "#cut_copper"
+        },
+        "down": {
+          "texture": "#cut_copper"
+        }
+      }
+    },
+    {
+      "from": [
+        4.2,
+        4.2,
+        15.6
+      ],
+      "to": [
+        11.8,
+        11.8,
+        15.85
+      ],
+      "faces": {
+        "north": {
+          "texture": "#cut_copper"
+        },
+        "south": {
+          "texture": "#cut_copper"
+        },
+        "east": {
+          "texture": "#cut_copper"
+        },
+        "west": {
+          "texture": "#cut_copper"
+        },
+        "up": {
+          "texture": "#cut_copper"
+        },
+        "down": {
+          "texture": "#cut_copper"
+        }
+      }
+    }
+  ]
+}

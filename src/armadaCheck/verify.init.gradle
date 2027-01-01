@@ -1,0 +1,19 @@
+gradle.beforeProject { project ->
+    def base = project.layout.projectDirectory.dir("build/polity-verification/task-pack-3")
+    def run = base.dir("verification-run")
+    project.layout.buildDirectory.set(base.dir("verification-output"))
+    project.afterEvaluate {
+        project.sourceSets.main.java.srcDir("src/armadaCheck/java")
+        project.sourceSets.main.resources.srcDir("src/armadaCheck/resources")
+        project.neoForge.runs.named("gameTestServer") {
+            gameDirectory = run.asFile
+        }
+        def installSable = project.tasks.register("installArmadaTestSable", Copy) {
+            from(project.layout.projectDirectory.file("libs/sable-neoforge-1.21.1-2.0.6.jar"))
+            into(run.dir("mods"))
+        }
+        project.tasks.named("runGameTestServer") {
+            dependsOn(installSable)
+        }
+    }
+}

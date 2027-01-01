@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:oak_boat"}, {"item": "minecraft:stick"}, {"item": "minecraft:string"}], "result": {"id": "archipelago:tender", "count": 1}}

@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:bamboo"}, {"item": "minecraft:string"}, {"item": "minecraft:stick"}], "result": {"id": "archipelago:batten", "count": 8}}

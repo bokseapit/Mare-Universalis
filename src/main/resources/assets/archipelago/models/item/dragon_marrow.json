@@ -1,0 +1,687 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "archipelago:item/dragon_marrow",
+    "glass": "minecraft:block/quartz_block_side",
+    "cork": "minecraft:block/spruce_planks",
+    "marrow": "minecraft:block/magma",
+    "ruby": "minecraft:block/redstone_block",
+    "glow": "minecraft:block/shroomlight",
+    "gold": "minecraft:block/gold_block"
+  },
+  "elements": [
+    {
+      "name": "marrow_base",
+      "from": [
+        4.2,
+        1.8,
+        4.2
+      ],
+      "to": [
+        11.8,
+        8.6,
+        11.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            7.6,
+            6.8
+          ],
+          "texture": "#ruby"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            7.6,
+            6.8
+          ],
+          "texture": "#ruby"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            7.6,
+            6.8
+          ],
+          "texture": "#ruby"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            7.6,
+            6.8
+          ],
+          "texture": "#ruby"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            7.6,
+            7.6
+          ],
+          "texture": "#ruby"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            7.6,
+            7.6
+          ],
+          "texture": "#ruby"
+        }
+      }
+    },
+    {
+      "name": "marrow_mid",
+      "from": [
+        4.6,
+        2.8,
+        4.6
+      ],
+      "to": [
+        11.4,
+        7.6,
+        11.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            4.8
+          ],
+          "texture": "#marrow"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            4.8
+          ],
+          "texture": "#marrow"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            4.8
+          ],
+          "texture": "#marrow"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            4.8
+          ],
+          "texture": "#marrow"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            6.8
+          ],
+          "texture": "#marrow"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            6.8
+          ],
+          "texture": "#marrow"
+        }
+      }
+    },
+    {
+      "name": "marrow_hi",
+      "from": [
+        5.4,
+        8.6,
+        5.4
+      ],
+      "to": [
+        10.6,
+        10.4,
+        10.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            5.2,
+            1.8
+          ],
+          "texture": "#glow"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            5.2,
+            1.8
+          ],
+          "texture": "#glow"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            5.2,
+            1.8
+          ],
+          "texture": "#glow"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            5.2,
+            1.8
+          ],
+          "texture": "#glow"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            5.2,
+            5.2
+          ],
+          "texture": "#glow"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            5.2,
+            5.2
+          ],
+          "texture": "#glow"
+        }
+      }
+    },
+    {
+      "name": "base_rim",
+      "from": [
+        3.8,
+        1.2,
+        3.8
+      ],
+      "to": [
+        12.2,
+        2.2,
+        12.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            8.4
+          ],
+          "texture": "#gold"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            8.4
+          ],
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "name": "mid_rim",
+      "from": [
+        3.8,
+        7.8,
+        3.8
+      ],
+      "to": [
+        12.2,
+        8.8,
+        12.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            1.0
+          ],
+          "texture": "#gold"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            8.4
+          ],
+          "texture": "#gold"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            8.4,
+            8.4
+          ],
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "name": "flask_neck",
+      "from": [
+        6.3,
+        10.4,
+        6.3
+      ],
+      "to": [
+        9.7,
+        13.4,
+        9.7
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.4,
+            3.0
+          ],
+          "texture": "#glass"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.4,
+            3.0
+          ],
+          "texture": "#glass"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3.4,
+            3.0
+          ],
+          "texture": "#glass"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3.4,
+            3.0
+          ],
+          "texture": "#glass"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.4,
+            3.4
+          ],
+          "texture": "#glass"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.4,
+            3.4
+          ],
+          "texture": "#glass"
+        }
+      }
+    },
+    {
+      "name": "neck_ring",
+      "from": [
+        5.9,
+        11.0,
+        5.9
+      ],
+      "to": [
+        10.1,
+        11.9,
+        10.1
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4.2,
+            0.9
+          ],
+          "texture": "#gold"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            4.2,
+            0.9
+          ],
+          "texture": "#gold"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            4.2,
+            0.9
+          ],
+          "texture": "#gold"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            4.2,
+            0.9
+          ],
+          "texture": "#gold"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4.2,
+            4.2
+          ],
+          "texture": "#gold"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4.2,
+            4.2
+          ],
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "name": "cork",
+      "from": [
+        6.7,
+        13.4,
+        6.7
+      ],
+      "to": [
+        9.3,
+        15.4,
+        9.3
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.0
+          ],
+          "texture": "#cork"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.0
+          ],
+          "texture": "#cork"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.0
+          ],
+          "texture": "#cork"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.0
+          ],
+          "texture": "#cork"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.6
+          ],
+          "texture": "#cork"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.6
+          ],
+          "texture": "#cork"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        8,
+        28,
+        -4
+      ],
+      "translation": [
+        1.2,
+        2.5,
+        0.5
+      ],
+      "scale": [
+        0.47840000000000005,
+        0.47840000000000005,
+        0.47840000000000005
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        8,
+        -28,
+        4
+      ],
+      "translation": [
+        1.2,
+        2.5,
+        0.5
+      ],
+      "scale": [
+        0.47840000000000005,
+        0.47840000000000005,
+        0.47840000000000005
+      ]
+    },
+    "gui": {
+      "rotation": [
+        22,
+        34,
+        -6
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    }
+  }
+}

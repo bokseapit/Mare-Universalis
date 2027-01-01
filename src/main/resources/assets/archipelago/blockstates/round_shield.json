@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "archipelago:block/round_shield", "y": 0}, "facing=east": {"model": "archipelago:block/round_shield", "y": 90}, "facing=south": {"model": "archipelago:block/round_shield", "y": 180}, "facing=west": {"model": "archipelago:block/round_shield", "y": 270}}}

@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "archipelago:item/northern_weapon"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, -90, 54],
+      "translation": [0, 7.2, 0.5],
+      "scale": [1.46, 1.72, 1.32]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [0, 90, -54],
+      "translation": [0, 7.2, 0.5],
+      "scale": [1.46, 1.72, 1.32]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, -90, 30],
+      "translation": [0.9, 4.7, 1.1],
+      "scale": [1.24, 1.44, 1.16]
+    },
+    "firstperson_lefthand": {
+      "rotation": [0, 90, -30],
+      "translation": [0.9, 4.7, 1.1],
+      "scale": [1.24, 1.44, 1.16]
+    }
+  }
+}

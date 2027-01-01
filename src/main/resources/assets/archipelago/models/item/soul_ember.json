@@ -1,0 +1,577 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "archipelago:item/soul_ember",
+    "cinder": "minecraft:block/crying_obsidian",
+    "flame": "minecraft:block/verdant_froglight_side",
+    "violet": "minecraft:block/amethyst_block",
+    "core": "minecraft:block/sea_lantern"
+  },
+  "elements": [
+    {
+      "name": "cinder",
+      "from": [
+        4.6,
+        2.0,
+        4.6
+      ],
+      "to": [
+        11.4,
+        7.6,
+        11.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            5.6
+          ],
+          "texture": "#cinder"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            5.6
+          ],
+          "texture": "#cinder"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            5.6
+          ],
+          "texture": "#cinder"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            5.6
+          ],
+          "texture": "#cinder"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            6.8
+          ],
+          "texture": "#cinder"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            6.8,
+            6.8
+          ],
+          "texture": "#cinder"
+        }
+      }
+    },
+    {
+      "name": "flame_mid",
+      "from": [
+        5.6,
+        5.8,
+        5.6
+      ],
+      "to": [
+        10.4,
+        12.6,
+        10.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4.8,
+            6.8
+          ],
+          "texture": "#flame"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            4.8,
+            6.8
+          ],
+          "texture": "#flame"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            4.8,
+            6.8
+          ],
+          "texture": "#flame"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            4.8,
+            6.8
+          ],
+          "texture": "#flame"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4.8,
+            4.8
+          ],
+          "texture": "#flame"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4.8,
+            4.8
+          ],
+          "texture": "#flame"
+        }
+      }
+    },
+    {
+      "name": "flame_core",
+      "from": [
+        6.6,
+        6.6,
+        6.6
+      ],
+      "to": [
+        9.4,
+        11.2,
+        9.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            4.6
+          ],
+          "texture": "#core"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            4.6
+          ],
+          "texture": "#core"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            4.6
+          ],
+          "texture": "#core"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            4.6
+          ],
+          "texture": "#core"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            2.8
+          ],
+          "texture": "#core"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            2.8
+          ],
+          "texture": "#core"
+        }
+      }
+    },
+    {
+      "name": "flame_tip",
+      "from": [
+        6.8,
+        12.4,
+        6.8
+      ],
+      "to": [
+        9.2,
+        15.2,
+        9.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.8
+          ],
+          "texture": "#violet"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.8
+          ],
+          "texture": "#violet"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.8
+          ],
+          "texture": "#violet"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.8
+          ],
+          "texture": "#violet"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.4
+          ],
+          "texture": "#violet"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.4
+          ],
+          "texture": "#violet"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          13.0,
+          8.0
+        ],
+        "axis": "y",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "tongue_l",
+      "from": [
+        4.0,
+        5.4,
+        6.6
+      ],
+      "to": [
+        6.6,
+        11.0,
+        9.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            5.6
+          ],
+          "texture": "#violet"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            5.6
+          ],
+          "texture": "#violet"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            5.6
+          ],
+          "texture": "#violet"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            5.6
+          ],
+          "texture": "#violet"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.8
+          ],
+          "texture": "#violet"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.8
+          ],
+          "texture": "#violet"
+        }
+      },
+      "rotation": {
+        "origin": [
+          5.5,
+          6.0,
+          8.0
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "tongue_r",
+      "from": [
+        9.4,
+        5.4,
+        6.6
+      ],
+      "to": [
+        12.0,
+        10.6,
+        9.4
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            5.2
+          ],
+          "texture": "#flame"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            5.2
+          ],
+          "texture": "#flame"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            5.2
+          ],
+          "texture": "#flame"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            5.2
+          ],
+          "texture": "#flame"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.8
+          ],
+          "texture": "#flame"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.6,
+            2.8
+          ],
+          "texture": "#flame"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.5,
+          6.0,
+          8.0
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        8,
+        28,
+        -4
+      ],
+      "translation": [
+        1.2,
+        2.5,
+        0.5
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        8,
+        -28,
+        4
+      ],
+      "translation": [
+        1.2,
+        2.5,
+        0.5
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "gui": {
+      "rotation": [
+        22,
+        36,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    }
+  }
+}

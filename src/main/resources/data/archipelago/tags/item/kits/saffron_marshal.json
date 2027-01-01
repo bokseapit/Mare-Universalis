@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:saffron_marshal_helmet",
+    "archipelago:saffron_marshal_chestplate",
+    "archipelago:saffron_marshal_leggings",
+    "archipelago:saffron_marshal_boots",
+    "archipelago:saffron_marshal_weapon"
+  ]
+}

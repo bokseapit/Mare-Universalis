@@ -1,0 +1,577 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "particle": "archipelago:item/void_quartz",
+    "obsidian": "minecraft:block/obsidian",
+    "amethyst": "minecraft:block/amethyst_block",
+    "purpur": "minecraft:block/purpur_block",
+    "glow": "minecraft:block/pearlescent_froglight_side"
+  },
+  "elements": [
+    {
+      "name": "base",
+      "from": [
+        3.2,
+        1.4,
+        3.2
+      ],
+      "to": [
+        12.8,
+        4.4,
+        12.8
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            9.6,
+            3.0
+          ],
+          "texture": "#obsidian"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            9.6,
+            3.0
+          ],
+          "texture": "#obsidian"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            9.6,
+            3.0
+          ],
+          "texture": "#obsidian"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            9.6,
+            3.0
+          ],
+          "texture": "#obsidian"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            9.6,
+            9.6
+          ],
+          "texture": "#obsidian"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            9.6,
+            9.6
+          ],
+          "texture": "#obsidian"
+        }
+      }
+    },
+    {
+      "name": "prism_main",
+      "from": [
+        6.0,
+        4.0,
+        6.0
+      ],
+      "to": [
+        10.0,
+        15.2,
+        10.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            4.0,
+            11.2
+          ],
+          "texture": "#amethyst"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            4.0,
+            11.2
+          ],
+          "texture": "#amethyst"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            4.0,
+            11.2
+          ],
+          "texture": "#amethyst"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            4.0,
+            11.2
+          ],
+          "texture": "#amethyst"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            4.0,
+            4.0
+          ],
+          "texture": "#amethyst"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            4.0,
+            4.0
+          ],
+          "texture": "#amethyst"
+        }
+      }
+    },
+    {
+      "name": "prism_tip",
+      "from": [
+        6.8,
+        13.8,
+        6.8
+      ],
+      "to": [
+        9.2,
+        15.8,
+        9.2
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.0
+          ],
+          "texture": "#glow"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.0
+          ],
+          "texture": "#glow"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.0
+          ],
+          "texture": "#glow"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.0
+          ],
+          "texture": "#glow"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.4
+          ],
+          "texture": "#glow"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.4,
+            2.4
+          ],
+          "texture": "#glow"
+        }
+      }
+    },
+    {
+      "name": "prism_l",
+      "from": [
+        3.4,
+        3.6,
+        5.6
+      ],
+      "to": [
+        6.4,
+        12.0,
+        8.6
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.4
+          ],
+          "texture": "#purpur"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.4
+          ],
+          "texture": "#purpur"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.4
+          ],
+          "texture": "#purpur"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.4
+          ],
+          "texture": "#purpur"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            3.0
+          ],
+          "texture": "#purpur"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            3.0
+          ],
+          "texture": "#purpur"
+        }
+      },
+      "rotation": {
+        "origin": [
+          5.2,
+          4.0,
+          7.0
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "prism_r",
+      "from": [
+        9.6,
+        3.6,
+        7.0
+      ],
+      "to": [
+        12.6,
+        11.6,
+        10.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.0
+          ],
+          "texture": "#amethyst"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.0
+          ],
+          "texture": "#amethyst"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.0
+          ],
+          "texture": "#amethyst"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            8.0
+          ],
+          "texture": "#amethyst"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            3.0
+          ],
+          "texture": "#amethyst"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            3.0,
+            3.0
+          ],
+          "texture": "#amethyst"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.8,
+          4.0,
+          8.5
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "prism_f",
+      "from": [
+        6.6,
+        3.6,
+        3.2
+      ],
+      "to": [
+        9.4,
+        9.8,
+        6.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            6.2
+          ],
+          "texture": "#purpur"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            6.2
+          ],
+          "texture": "#purpur"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            6.2
+          ],
+          "texture": "#purpur"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            6.2
+          ],
+          "texture": "#purpur"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            2.8
+          ],
+          "texture": "#purpur"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2.8,
+            2.8
+          ],
+          "texture": "#purpur"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.0,
+          4.0,
+          4.8
+        ],
+        "axis": "x",
+        "angle": 22.5,
+        "rescale": false
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        20,
+        0
+      ],
+      "translation": [
+        0,
+        2.2,
+        1.0
+      ],
+      "scale": [
+        0.52,
+        0.52,
+        0.52
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        8,
+        28,
+        -4
+      ],
+      "translation": [
+        1.2,
+        2.5,
+        0.5
+      ],
+      "scale": [
+        0.47840000000000005,
+        0.47840000000000005,
+        0.47840000000000005
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        8,
+        -28,
+        4
+      ],
+      "translation": [
+        1.2,
+        2.5,
+        0.5
+      ],
+      "scale": [
+        0.47840000000000005,
+        0.47840000000000005,
+        0.47840000000000005
+      ]
+    },
+    "gui": {
+      "rotation": [
+        24,
+        38,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.88,
+        0.88,
+        0.88
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        3.0,
+        0
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.78,
+        0.78,
+        0.78
+      ]
+    }
+  }
+}

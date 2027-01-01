@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:neutral_veteran_helmet",
+    "archipelago:neutral_veteran_chestplate",
+    "archipelago:neutral_veteran_leggings",
+    "archipelago:neutral_veteran_boots",
+    "archipelago:neutral_veteran_weapon"
+  ]
+}

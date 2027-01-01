@@ -1,0 +1,122 @@
+[
+  {
+    "path": "mods/sable-neoforge-1.21.1-2.0.6.jar",
+    "hashes": {
+      "sha512": "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8",
+      "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar"
+    ],
+    "fileSize": 12986135,
+    "env": {
+      "client": "required",
+      "server": "required"
+    }
+  },
+  {
+    "path": "mods/sophisticatedcore-1.21.1-1.5.52.2544.jar",
+    "hashes": {
+      "sha512": "e300d8686fec214bfdcb2e547f8a89c7bed7036c2ee45e7352294a16546a2b5f054c6212d5c52350ba1694b4114270495eaf4787dcb0a4595fc92a114b00f7e9",
+      "sha1": "9a05a777a9132dd56791c0d92c1ff70e4d525d77"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/nmoqTijg/versions/1LO8b7wj/sophisticatedcore-1.21.1-1.5.52.2544.jar"
+    ],
+    "fileSize": 1888177,
+    "env": {
+      "client": "required",
+      "server": "required"
+    }
+  },
+  {
+    "path": "mods/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar",
+    "hashes": {
+      "sha512": "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685ee7d3b857bd546916f51b7a065152b4bb1c7420d8ec1a9935e7cc0afc",
+      "sha1": "c255c4f2e6d1eb493a2d47e9d04430b94f9650fb"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+    ],
+    "fileSize": 1377347,
+    "env": {
+      "client": "required",
+      "server": "required"
+    }
+  },
+  {
+    "path": "mods/sodium-neoforge-0.8.13+mc1.21.1.jar",
+    "hashes": {
+      "sha512": "4f537696af95411e9daf15795fb5fcbc49913d488a96fa912fa8f1d7db408710995e8a1461190f3cd0f8217bf9e35e9539176592428ed587ca2d7aa84450a390",
+      "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/AANobbMI/versions/uMOpc5uV/sodium-neoforge-0.8.13%2Bmc1.21.1.jar"
+    ],
+    "fileSize": 1292934,
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    }
+  },
+  {
+    "path": "mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+    "hashes": {
+      "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+      "sha512": "33fddb430e16222902eac75b8b3d57c381b0f3cc729f3b56c4628df12ca108f23a0b11e2feb167923d6d14d1fc7e8ee1a977ec421b19d1951bdca74c4092b9c5"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/YL57xq9U/versions/KduFYu4t/iris-neoforge-1.8.14-beta.1%2Bmc1.21.1.jar"
+    ],
+    "fileSize": 2540723,
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    }
+  },
+  {
+    "path": "mods/wakes-1.21.1-NeoForge-1.4.1.jar",
+    "hashes": {
+      "sha512": "a3bc9480250b9a76ef53dec894f149b0528fd64ed81bcf7cd1570e4da022683eb7842e00e2aa84ae3235419684110da8bfa9d3ee57c2e21cc356dd47ba94406c",
+      "sha1": "e55b63465e733b0faee50c9c336b82a5bca857a8"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/E0SdeAoH/versions/Z3Ic8n5N/wakes-1.21.1-NeoForge-1.4.1.jar"
+    ],
+    "fileSize": 222430,
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    }
+  },
+  {
+    "path": "mods/particlerain-4.0.4+1.21.1-neoforge.jar",
+    "hashes": {
+      "sha512": "0e3ba8f5f83904ff8979d8d69f8e5be0eef340b6d1e326762ec9ab933c088ab63ef3b88117dc1023000ade11e9ad23d84390e3840b08519bb20638c131b08151",
+      "sha1": "0a8c52eea34e3bf9edcc7b2b03d1f8a100cb71be"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/nrikgvxm/versions/DW2m22Qi/particlerain-4.0.4%2B1.21.1-neoforge.jar"
+    ],
+    "fileSize": 626707,
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    }
+  },
+  {
+    "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+    "hashes": {
+      "sha1": "25b3b06a6101c1e401e1d4074beaa9b23fe77cc5",
+      "sha512": "a4dd92aad49c96db70c12e5958febb45aea39db9d05705b9e7cab564c3e24c7b41ed39ce900a955747f2505728198b996320117429a26854781ec47264dbad02"
+    },
+    "downloads": [
+      "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip"
+    ],
+    "fileSize": 567670,
+    "env": {
+      "client": "required",
+      "server": "unsupported"
+    }
+  }
+]

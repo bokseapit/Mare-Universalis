@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "archipelago:block/splice", "y": 0}, "facing=east": {"model": "archipelago:block/splice", "y": 90}, "facing=south": {"model": "archipelago:block/splice", "y": 180}, "facing=west": {"model": "archipelago:block/splice", "y": 270}}}

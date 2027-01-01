@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shapeless", "category": "misc", "ingredients": [{"item": "minecraft:lantern"}, {"item": "minecraft:dark_oak_trapdoor"}, {"item": "minecraft:gold_nugget"}], "result": {"id": "archipelago:lattice", "count": 4}}

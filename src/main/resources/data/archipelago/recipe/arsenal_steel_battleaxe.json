@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "archipelago:iron_battleaxe"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "archipelago:ancient_iron_core"
+    },
+    {
+      "item": "minecraft:flint"
+    }
+  ],
+  "result": {
+    "id": "archipelago:steel_battleaxe",
+    "count": 1
+  }
+}

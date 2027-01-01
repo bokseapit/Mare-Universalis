@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "archipelago:iron_warhammer"
+    },
+    {
+      "item": "minecraft:iron_block"
+    },
+    {
+      "item": "archipelago:ancient_iron_core"
+    },
+    {
+      "item": "archipelago:earth_crystal"
+    }
+  ],
+  "result": {
+    "id": "archipelago:steel_warhammer",
+    "count": 1
+  }
+}

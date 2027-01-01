@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:corsair_marshal_helmet",
+    "archipelago:corsair_marshal_chestplate",
+    "archipelago:corsair_marshal_leggings",
+    "archipelago:corsair_marshal_boots",
+    "archipelago:corsair_marshal_weapon"
+  ]
+}

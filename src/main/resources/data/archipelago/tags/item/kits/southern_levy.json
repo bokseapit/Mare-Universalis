@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:southern_levy_helmet",
+    "archipelago:southern_levy_chestplate",
+    "archipelago:southern_levy_leggings",
+    "archipelago:southern_levy_boots",
+    "archipelago:southern_levy_weapon"
+  ]
+}

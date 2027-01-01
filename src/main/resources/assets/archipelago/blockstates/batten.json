@@ -1,0 +1,1 @@
+{"variants": {"facing=north": {"model": "archipelago:block/batten", "y": 0}, "facing=east": {"model": "archipelago:block/batten", "y": 90}, "facing=south": {"model": "archipelago:block/batten", "y": 180}, "facing=west": {"model": "archipelago:block/batten", "y": 270}}}

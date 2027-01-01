@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "archipelago:astral_levy_helmet",
+    "archipelago:astral_levy_chestplate",
+    "archipelago:astral_levy_leggings",
+    "archipelago:astral_levy_boots",
+    "archipelago:astral_levy_weapon"
+  ]
+}

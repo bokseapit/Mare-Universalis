@@ -1,0 +1,8 @@
+{
+    "required": true,
+    "package": "cn.archipelago.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "client": ["WakeQueueMixin", "CreateWorldMixin", "HealthHudMixin"],
+    "mixins": ["ExperienceOrbMixin", "SableTrackingOrderMixin"],
+    "injectors": {"defaultRequire": 1}
+}
